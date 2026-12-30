@@ -1,0 +1,8 @@
+	binclude "Credits/Start/GHZ A.bin"
+	binclude "Credits/Start/MZ.bin"
+	binclude "Credits/Start/SYZ.bin"
+	binclude "Credits/Start/LZ.bin"
+	binclude "Credits/Start/SLZ.bin"
+	binclude "Credits/Start/SBZ A.bin"
+	binclude "Credits/Start/SBZ B.bin"
+	binclude "Credits/Start/GHZ B.bin"

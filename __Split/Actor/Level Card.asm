@@ -1,0 +1,6 @@
+		include "Level/_Common/Actor/Title Cards.asm"
+		include "Level/_Common/Actor/Game Over.asm"
+		include "Level/_Common/Actor/Got Through Card.asm"
+		include "Special/Actor/Result Screen.asm"
+		include "Special/Actor/Result Chaos Emeralds.asm"
+		include "Level/_Common/Map/Title Cards.asm"

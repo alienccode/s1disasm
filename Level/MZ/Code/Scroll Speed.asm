@@ -1,0 +1,2 @@
+BgScroll_MZ:
+		rts

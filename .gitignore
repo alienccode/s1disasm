@@ -1,0 +1,8 @@
+# Misc. compiler output.
+*.lst
+*.log
+*.p
+
+# Built ROMs.
+s1built.bin
+s1built.prev.bin

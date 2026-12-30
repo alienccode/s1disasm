@@ -1,0 +1,8 @@
+*.asm text
+*.bin binary
+*.dpcm binary
+*.eni binary
+*.kos binary
+*.nem binary
+*.pcm binary
+*.smps binary

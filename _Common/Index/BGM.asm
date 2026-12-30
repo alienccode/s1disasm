@@ -1,0 +1,20 @@
+ptr_mus81:	dc.l Music81
+ptr_mus82:	dc.l Music82
+ptr_mus83:	dc.l Music83
+ptr_mus84:	dc.l Music84
+ptr_mus85:	dc.l Music85
+ptr_mus86:	dc.l Music86
+ptr_mus87:	dc.l Music87
+ptr_mus88:	dc.l Music88
+ptr_mus89:	dc.l Music89
+ptr_mus8A:	dc.l Music8A
+ptr_mus8B:	dc.l Music8B
+ptr_mus8C:	dc.l Music8C
+ptr_mus8D:	dc.l Music8D
+ptr_mus8E:	dc.l Music8E
+ptr_mus8F:	dc.l Music8F
+ptr_mus90:	dc.l Music90
+ptr_mus91:	dc.l Music91
+ptr_mus92:	dc.l Music92
+ptr_mus93:	dc.l Music93
+ptr_musend

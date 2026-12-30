@@ -1,0 +1,8 @@
+Demo_EndGHZ1: include "Credits/Demo/GHZ A.asm"
+Demo_EndMZ: include "Credits/Demo/MZ.asm"
+Demo_EndSYZ: include "Credits/Demo/SYZ.asm"
+Demo_EndLZ: include "Credits/Demo/LZ.asm"
+Demo_EndSLZ: include "Credits/Demo/SLZ.asm"
+Demo_EndSBZ1: include "Credits/Demo/SBZ A.asm"
+Demo_EndSBZ2: include "Credits/Demo/SBZ B.asm"
+Demo_EndGHZ2: include "Credits/Demo/GHZ B.asm"

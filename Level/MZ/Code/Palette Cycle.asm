@@ -1,0 +1,2 @@
+PalCycle_MZ:
+		rts

@@ -1,0 +1,21 @@
+		include "Level/MZ/Actor/Large Grassy Platforms.asm"
+LGrass_Data1: binclude "Level/MZ/Data/Platform A.bin"
+	even
+LGrass_Data2: binclude "Level/MZ/Data/Platform B.bin"
+	even
+LGrass_Data3: binclude "Level/MZ/Data/Platform C.bin"
+	even
+		include "Level/MZ/Actor/Burning Grass.asm"
+		include "Level/MZ/Anim/Burning Grass.asm"
+Map_LGrass:	include "Level/MZ/Map/Large Grassy Platforms.asm"
+Map_Fire:	include "Level/_Common/Map/Fireballs.asm"
+		include "Level/MZ/Actor/Large Green Glass Blocks.asm"
+Map_Glass:	include "Level/MZ/Map/Large Green Glass Blocks.asm"
+		include "Level/MZ/Actor/Chained Stompers.asm"
+		include "Level/MZ/Actor/Sideways Stomper (Unused).asm"
+Map_CStom:	include "Level/MZ/Map/Chained Stompers.asm"
+Map_SStom:	include "Level/MZ/Map/Sideways Stomper.asm"
+		include "Level/_Common/Actor/Button.asm"
+Map_But:	include "Level/_Common/Map/Button.asm"
+		include "Level/_Common/Actor/Pushable Blocks.asm"
+Map_Push:	include "Level/_Common/Map/Pushable Blocks.asm"

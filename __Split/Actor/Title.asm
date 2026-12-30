@@ -1,0 +1,7 @@
+		include "Title/Actor/Sonic.asm"
+		include "Title/Actor/Press Start and TM.asm"
+		include "Title/Anim/Sonic.asm"
+		include "Title/Anim/Press Start and TM.asm"
+		include "_Common/Actor/AnimateSprite.asm"
+Map_PSB:	include "Title/Map/Press Start and TM.asm"
+Map_TSon:	include "Title/Map/Sonic.asm"
